@@ -1,0 +1,10 @@
+{
+  "name": "@pakakas/at",
+  "version": "1.0.0",
+  "description": "Execute commands at a later time",
+  "main": "at.ts",
+  "bin": {
+    "at": "at.ts"
+  },
+  "license": "ISC"
+}
